@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <title>Question Generator</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+    <div class="container">
+    <h1>Question Generator</h1>
+    <p>Welcome! Enter a subject and topic to generate practice question.</p>
+
+    <form action="/generate" method="post">
+        <div>
+        <label for="subject">Subject:</label>
+        <input type = "text" name = "subject" id="subject" placeholder ="e.g. Biology" required>
+        </div>
+
+        <div>
+        <label for="topic"> Topic: </label>
+        <input type = "text" name="topic" id="topic" placeholder = "e.g. Photosynthesis" required>
+        </div>
+
+        <div>
+        <label for="num_questions">Number of Questions:</label>
+        <input type="number" name="num_questions" id="num_questions" value="5" min="1" max="20" required>
+        </div>
+
+        <button type="submit">Generate Questions</button>
+    </form>
+        <div class="results"><!-- RESULTS --></div>
+    <p class="footer">Built by Munkaila Zakiatu</p>
+    </div>
+    </body>
+</html>
+
+
+
+
+
+
+
+
